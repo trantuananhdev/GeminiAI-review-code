@@ -1,0 +1,12 @@
+{
+    "name": "ai-code-review-extension",
+    "version": "1.0.0",
+    "scripts": {
+        "build": "tsc && npm run copy",
+        "copy": "node copy-static.js"
+    },
+    "devDependencies": {
+        "@types/chrome": "^0.1.37",
+        "typescript": "^5.4.0"
+    }
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+# package-lock.json  <-- Đã bỏ chặn để giúp đồng bộ version thư viện
+
+# Build output
+dist/
+out/
+build/
+
+# Environment variables (Cực kỳ quan trọng)
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE - VS Code & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs
+*-debug.log*
+*-error.log*
+
+# TypeScript
+*.tsbuildinfo
