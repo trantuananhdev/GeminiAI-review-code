@@ -1,0 +1,29 @@
+{
+    "manifest_version": 3,
+    "name": "AI Code Review Assistant",
+    "version": "1.0",
+    "permissions": ["activeTab", "storage", "clipboardWrite"],
+    "background": {
+      "service_worker": "background/index.js"
+    },
+    "content_scripts": [
+      {
+        "matches": [
+          "https://github.com/*/*/pull/*",
+          "https://gitlab.com/*/*/-/merge_requests/*"
+        ],
+        "js": ["content/index.js"]
+      }
+    ],
+    "web_accessible_resources": [
+      {
+        "resources": [
+          "sidebar/sidebar.html",
+          "sidebar/sidebar.js",
+          "sidebar/sidebar.css"
+        ],
+        "matches": ["<all_urls>"]
+      }
+    ],
+    "action": {}
+  }
