@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+  <div class="header">
+    <h2>AI Code Review</h2>
+    <button id="closeBtn" class="close-btn" title="Close sidebar">&times;</button>
+  </div>
+  <div class="controls">
+    <input id="apiKey" placeholder="Gemini API Key" title="Your Gemini API key (saved automatically in Chrome sync storage)" />
+    <select id="langSelect" title="Language for UI labels and AI review output">
+      <option value="en">English</option>
+      <option value="vi">Vietnamese</option>
+    </select>
+    <button id="reviewBtn" title="Run AI review for the current PR/MR">Review</button>
+  </div>
+  <div id="results"></div>
+  <script type="module" src="sidebar.js"></script>
+</body>
+</html>
